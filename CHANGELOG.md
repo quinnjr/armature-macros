@@ -9,6 +9,8 @@ Earlier changes are recorded in the workspace [`CHANGELOG.md`](../CHANGELOG.md).
 
 ## [Unreleased]
 
+## [0.7.0] - 2026-12-04
+
 ### Changed
 
 - `serde_json` is now a dev-dependency only: the JSON macros expand to `serde_json::` paths that resolve in the calling crate, which already has to depend on it.
